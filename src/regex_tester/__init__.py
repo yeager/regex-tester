@@ -1,3 +1,3 @@
 """Regex Tester - Visual regex testing tool."""
 
-__version__ = "0.1.2"
+__version__ = "0.1.5"
